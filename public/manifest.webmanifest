@@ -1,0 +1,25 @@
+{
+  "name": "IBGE MASTER — ACS + ACI",
+  "short_name": "IBGE Master",
+  "description": "Sistema completo de preparação para os concursos IBGE Agente Censitário Supervisor (ACS) e Agente Censitário de Informática (ACI).",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0f14",
+  "theme_color": "#c1ff00",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
